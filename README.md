@@ -1,6 +1,6 @@
 # ISM2411 Capstone - Accounts Payable Ledger Analysis
 
-[![Watch My Capstone Presentation](https://img.youtube.com/vi/AETXkvtm9m0/0.jpg)](https://youtu.be/AETXkvtm9m0)
+[![Watch My Capstone Presentation](https://img.youtube.com/vi/AEIXkvtm9m0/0.jpg)](https://youtu.be/AEIXkvtm9m0)
 
 
 ## How to run it
