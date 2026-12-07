@@ -1,8 +1,7 @@
 # ISM2411 Capstone - Accounts Payable Ledger Analysis
 
-[![Capstone video]([ism2411-accounting-capstone](https://youtu.be/AEIXkvtm9m0?si=GhOFWs-LbgmyB7b0))
+[![Watch My Capstone Presentation](https://img.youtube.com/vi/AETXkvtm9m0/0.jpg)](https://youtu.be/AETXkvtm9m0)
 
-<!-- Before submitting, replace VIDEO_ID in both places above with your Public YouTube video's ID. -->
 
 ## How to run it
 
